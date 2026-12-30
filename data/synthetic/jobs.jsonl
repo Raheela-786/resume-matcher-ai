@@ -1,0 +1,60 @@
+{"created_at": "2026-12-14T00:00:00+00:00", "job_id": "JOB-001", "preferred_skills": ["Node.js", "Machine Learning", "machine learning"], "required_skills": ["HTML", "Python", "Data Analysis"], "title": "Backend Developer"}
+{"created_at": "2026-09-05T00:00:00+00:00", "job_id": "JOB-002", "preferred_skills": ["Data Analysis", "TensorFlow"], "required_skills": ["SQL", "Data Analysis", "machine learning"], "title": "Software Engineer"}
+{"created_at": "2026-08-16T00:00:00+00:00", "job_id": "JOB-003", "preferred_skills": ["TensorFlow", "C++"], "required_skills": ["machine learning", "NodeJS", "TensorFlow"], "title": "Frontend Developer"}
+{"created_at": "2026-10-12T00:00:00+00:00", "job_id": "JOB-004", "preferred_skills": ["machine learning", "HTML"], "required_skills": ["Git", "python "], "title": "Backend Developer"}
+{"created_at": "2026-07-25T00:00:00+00:00", "job_id": "JOB-005", "preferred_skills": ["CSS", "Machine Learning", "NodeJS"], "required_skills": ["JAVA", "machine learning"], "title": "Software Engineer"}
+{"created_at": "2026-09-27T00:00:00+00:00", "job_id": "JOB-006", "preferred_skills": ["python ", "TensorFlow"], "required_skills": ["C++", "machine learning"], "title": "ML Research Assistant"}
+{"created_at": "2026-07-08T00:00:00+00:00", "job_id": "JOB-007", "preferred_skills": ["JAVA"], "required_skills": ["HTML", "React", "Data Analysis"], "title": "Software Engineer"}
+{"created_at": "2026-12-09T00:00:00+00:00", "job_id": "JOB-008", "preferred_skills": ["C++", "Python", "JAVA"], "required_skills": ["machine learning", "Python", "JAVA"], "title": "Data Scientist"}
+{"created_at": "2026-07-06T00:00:00+00:00", "job_id": "JOB-009", "preferred_skills": ["Machine Learning"], "required_skills": ["TensorFlow", "machine learning", "Node.js", "CSS"], "title": "Data Analyst"}
+{"created_at": "2026-08-13T00:00:00+00:00", "job_id": "JOB-010", "preferred_skills": ["Machine Learning"], "required_skills": ["TensorFlow", "NodeJS", "Data Analysis"], "title": "Backend Developer"}
+{"created_at": "2026-12-20T00:00:00+00:00", "job_id": "JOB-011", "preferred_skills": ["SQL"], "required_skills": ["React", "Deep Learning", "Machine Learning"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-10-21T00:00:00+00:00", "job_id": "JOB-012", "preferred_skills": ["HTML"], "required_skills": ["Data Analysis", "C++", "HTML"], "title": "Data Analyst"}
+{"created_at": "2026-11-22T00:00:00+00:00", "job_id": "JOB-013", "preferred_skills": ["Node.js", "python "], "required_skills": ["CSS", "TensorFlow"], "title": "AI Engineer"}
+{"created_at": "2026-07-05T00:00:00+00:00", "job_id": "JOB-014", "preferred_skills": ["JAVA", "Data Analysis"], "required_skills": ["machine learning", "C++", "TensorFlow"], "title": "Backend Developer"}
+{"created_at": "2026-11-16T00:00:00+00:00", "job_id": "JOB-015", "preferred_skills": ["CSS", "C++", "Machine Learning"], "required_skills": ["TensorFlow", "Deep Learning", "python ", "HTML"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-08-22T00:00:00+00:00", "job_id": "JOB-016", "preferred_skills": ["NodeJS"], "required_skills": ["NodeJS", "python ", "SQL"], "title": "Python Developer"}
+{"created_at": "2026-12-10T00:00:00+00:00", "job_id": "JOB-017", "preferred_skills": ["Machine Learning", "CSS", "python "], "required_skills": ["TensorFlow", "NodeJS", "Data Analysis"], "title": "Frontend Developer"}
+{"created_at": "2026-10-06T00:00:00+00:00", "job_id": "JOB-018", "preferred_skills": ["JAVA", "Deep Learning"], "required_skills": ["Deep Learning", "HTML", "Node.js"], "title": "AI Engineer"}
+{"created_at": "2026-08-07T00:00:00+00:00", "job_id": "JOB-019", "preferred_skills": ["Machine Learning", "C++"], "required_skills": ["C++", "React", "HTML"], "title": "ML Research Assistant"}
+{"created_at": "2026-08-16T00:00:00+00:00", "job_id": "JOB-020", "preferred_skills": ["python ", "Git", "Deep Learning"], "required_skills": ["Machine Learning", "Node.js"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-10-15T00:00:00+00:00", "job_id": "JOB-021", "preferred_skills": ["NodeJS", "machine learning", "HTML"], "required_skills": ["machine learning", "JAVA", "Deep Learning"], "title": "AI Engineer"}
+{"created_at": "2026-10-10T00:00:00+00:00", "job_id": "JOB-022", "preferred_skills": ["Machine Learning", "React"], "required_skills": ["Node.js", "React", "HTML"], "title": "ML Research Assistant"}
+{"created_at": "2026-07-20T00:00:00+00:00", "job_id": "JOB-023", "preferred_skills": ["Machine Learning", "JAVA", "React"], "required_skills": ["JAVA", "HTML", "React", "Deep Learning"], "title": "ML Research Assistant"}
+{"created_at": "2026-12-15T00:00:00+00:00", "job_id": "JOB-024", "preferred_skills": ["JAVA"], "required_skills": ["python ", "Git", "C++"], "title": "ML Research Assistant"}
+{"created_at": "2026-07-19T00:00:00+00:00", "job_id": "JOB-025", "preferred_skills": ["Python", "NodeJS"], "required_skills": ["Node.js", "Data Analysis", "CSS"], "title": "Full Stack Developer"}
+{"created_at": "2026-12-08T00:00:00+00:00", "job_id": "JOB-026", "preferred_skills": ["Data Analysis", "Machine Learning", "NodeJS"], "required_skills": ["CSS", "NodeJS", "SQL"], "title": "Python Developer"}
+{"created_at": "2026-09-30T00:00:00+00:00", "job_id": "JOB-027", "preferred_skills": ["C++", "SQL"], "required_skills": ["C++", "Node.js"], "title": "ML Research Assistant"}
+{"created_at": "2026-09-29T00:00:00+00:00", "job_id": "JOB-028", "preferred_skills": ["React", "TensorFlow", "Git"], "required_skills": ["React", "Git"], "title": "Software Engineer"}
+{"created_at": "2026-08-29T00:00:00+00:00", "job_id": "JOB-029", "preferred_skills": ["SQL", "machine learning", "Deep Learning"], "required_skills": ["TensorFlow", "HTML"], "title": "AI Engineer"}
+{"created_at": "2026-10-13T00:00:00+00:00", "job_id": "JOB-030", "preferred_skills": ["python "], "required_skills": ["C++", "SQL", "JAVA"], "title": "Software Engineer"}
+{"created_at": "2026-11-16T00:00:00+00:00", "job_id": "JOB-031", "preferred_skills": ["React", "SQL"], "required_skills": ["Git", "SQL", "Deep Learning", "JAVA"], "title": "Data Analyst"}
+{"created_at": "2026-09-17T00:00:00+00:00", "job_id": "JOB-032", "preferred_skills": ["JAVA"], "required_skills": ["C++", "NodeJS", "Machine Learning", "Deep Learning"], "title": "Full Stack Developer"}
+{"created_at": "2026-10-15T00:00:00+00:00", "job_id": "JOB-033", "preferred_skills": ["python ", "Python"], "required_skills": ["NodeJS", "SQL", "CSS"], "title": "Data Analyst"}
+{"created_at": "2026-11-22T00:00:00+00:00", "job_id": "JOB-034", "preferred_skills": ["Git"], "required_skills": ["Deep Learning", "Machine Learning", "HTML", "Python"], "title": "Frontend Developer"}
+{"created_at": "2026-12-13T00:00:00+00:00", "job_id": "JOB-035", "preferred_skills": ["Data Analysis"], "required_skills": ["TensorFlow", "Data Analysis", "Node.js", "machine learning"], "title": "ML Research Assistant"}
+{"created_at": "2026-08-19T00:00:00+00:00", "job_id": "JOB-036", "preferred_skills": ["Data Analysis"], "required_skills": ["Node.js", "machine learning", "HTML", "Machine Learning"], "title": "Data Analyst"}
+{"created_at": "2026-09-17T00:00:00+00:00", "job_id": "JOB-037", "preferred_skills": ["SQL", "JAVA", "python "], "required_skills": ["HTML", "Git", "CSS", "React"], "title": "Backend Developer"}
+{"created_at": "2026-08-20T00:00:00+00:00", "job_id": "JOB-038", "preferred_skills": ["Data Analysis"], "required_skills": ["TensorFlow", "Data Analysis", "JAVA"], "title": "Python Developer"}
+{"created_at": "2026-08-16T00:00:00+00:00", "job_id": "JOB-039", "preferred_skills": ["React", "Data Analysis", "NodeJS"], "required_skills": ["python ", "JAVA"], "title": "Data Analyst"}
+{"created_at": "2026-07-22T00:00:00+00:00", "job_id": "JOB-040", "preferred_skills": ["React", "JAVA", "Node.js"], "required_skills": ["Machine Learning", "machine learning"], "title": "Frontend Developer"}
+{"created_at": "2026-10-11T00:00:00+00:00", "job_id": "JOB-041", "preferred_skills": ["Deep Learning", "TensorFlow", "CSS"], "required_skills": ["React", "HTML", "Git", "C++"], "title": "Data Analyst"}
+{"created_at": "2026-10-09T00:00:00+00:00", "job_id": "JOB-042", "preferred_skills": ["SQL", "Node.js", "CSS"], "required_skills": ["TensorFlow", "machine learning"], "title": "Python Developer"}
+{"created_at": "2026-07-30T00:00:00+00:00", "job_id": "JOB-043", "preferred_skills": ["NodeJS", "TensorFlow", "Python"], "required_skills": ["Deep Learning", "Machine Learning", "React", "Data Analysis"], "title": "Data Analyst"}
+{"created_at": "2026-06-30T00:00:00+00:00", "job_id": "JOB-044", "preferred_skills": ["NodeJS", "Python", "CSS"], "required_skills": ["Data Analysis", "JAVA"], "title": "AI Engineer"}
+{"created_at": "2026-09-12T00:00:00+00:00", "job_id": "JOB-045", "preferred_skills": ["Git", "JAVA"], "required_skills": ["Python", "NodeJS"], "title": "Data Scientist"}
+{"created_at": "2026-08-16T00:00:00+00:00", "job_id": "JOB-046", "preferred_skills": ["python ", "TensorFlow", "JAVA"], "required_skills": ["Deep Learning", "Git", "C++"], "title": "Data Scientist"}
+{"created_at": "2026-08-31T00:00:00+00:00", "job_id": "JOB-047", "preferred_skills": ["React", "JAVA"], "required_skills": ["React", "Deep Learning", "NodeJS", "HTML"], "title": "Full Stack Developer"}
+{"created_at": "2026-11-07T00:00:00+00:00", "job_id": "JOB-048", "preferred_skills": ["HTML", "CSS", "NodeJS"], "required_skills": ["TensorFlow", "React", "Data Analysis"], "title": "Data Scientist"}
+{"created_at": "2026-06-29T00:00:00+00:00", "job_id": "JOB-049", "preferred_skills": ["Node.js", "TensorFlow"], "required_skills": ["CSS", "SQL", "Machine Learning"], "title": "Data Analyst"}
+{"created_at": "2026-08-02T00:00:00+00:00", "job_id": "JOB-050", "preferred_skills": ["HTML", "Machine Learning", "python "], "required_skills": ["Deep Learning", "machine learning", "HTML"], "title": "Full Stack Developer"}
+{"created_at": "2026-12-16T00:00:00+00:00", "job_id": "JOB-051", "preferred_skills": ["CSS"], "required_skills": ["Data Analysis", "Git", "machine learning"], "title": "Frontend Developer"}
+{"created_at": "2026-11-05T00:00:00+00:00", "job_id": "JOB-052", "preferred_skills": ["Deep Learning", "SQL"], "required_skills": ["JAVA", "machine learning", "NodeJS", "React"], "title": "Full Stack Developer"}
+{"created_at": "2026-07-08T00:00:00+00:00", "job_id": "JOB-053", "preferred_skills": ["NodeJS", "SQL", "Python"], "required_skills": ["HTML", "JAVA", "python "], "title": "Full Stack Developer"}
+{"created_at": "2026-10-03T00:00:00+00:00", "job_id": "JOB-054", "preferred_skills": ["Git"], "required_skills": ["NodeJS", "Python"], "title": "Data Analyst"}
+{"created_at": "2026-08-27T00:00:00+00:00", "job_id": "JOB-055", "preferred_skills": ["machine learning", "Node.js", "React"], "required_skills": ["Machine Learning", "Python"], "title": "Data Analyst"}
+{"created_at": "2026-12-04T00:00:00+00:00", "job_id": "JOB-056", "preferred_skills": ["python ", "C++"], "required_skills": ["Node.js", "Data Analysis", "Machine Learning", "machine learning"], "title": "ML Research Assistant"}
+{"created_at": "2026-11-11T00:00:00+00:00", "job_id": "JOB-057", "preferred_skills": ["Git"], "required_skills": ["python ", "C++"], "title": "Python Developer"}
+{"created_at": "2026-10-11T00:00:00+00:00", "job_id": "JOB-058", "preferred_skills": ["python ", "Python"], "required_skills": ["Deep Learning", "JAVA", "TensorFlow"], "title": "ML Research Assistant"}
+{"created_at": "2026-11-22T00:00:00+00:00", "job_id": "JOB-059", "preferred_skills": ["Deep Learning", "C++"], "required_skills": ["SQL", "C++", "machine learning", "Machine Learning"], "title": "Full Stack Developer"}
+{"created_at": "2026-11-15T00:00:00+00:00", "job_id": "JOB-060", "preferred_skills": ["React"], "required_skills": ["HTML", "SQL", "Data Analysis"], "title": "Data Analyst"}

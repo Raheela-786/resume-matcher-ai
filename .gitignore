@@ -1,0 +1,27 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment Variables
+.env
+
+# IDE
+.vscode/
+
+# Build Files
+build/
+dist/
+*.egg-info/
+
+# Test and Coverage
+.coverage
+htmlcov/
+
+# OS Files
+.DS_Store
+Thumbs.db
